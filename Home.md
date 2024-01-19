@@ -10,7 +10,11 @@ To do for Gabby:
 
 
 General To-Dos: Flesh out the introduction (can re-use pieces from the dissertation intro)
+
 Re-assess results based on changes to distance usage
+
 Plan out preliminary steps for SIRAH work
+
 Determine end point for paper (point after which further analysis will need to be handed off to someone else to get the paper done)
+
 Do QA testing on code for open-sourcing
