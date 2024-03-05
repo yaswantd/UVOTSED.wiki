@@ -9,7 +9,7 @@ Use the "Best Distance" array rather than the "hubble flow distance" array for a
 Literature review- what papers have come out in the past 1.5 years that are relevant to what we are now doing?
 
 ## To do for Gabby
-
+Create wavelength graphs, create boxplots for each graph, and explore the Fig. 10 graph from Thorp et al. 2024
 
 ## General To-Dos
 Flesh out the introduction (can re-use pieces from the dissertation intro)
