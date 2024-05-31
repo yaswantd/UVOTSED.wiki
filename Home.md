@@ -5,7 +5,9 @@ Here's where we can track changes and make notes to what needs to be done.
 ## To do for Yaswant
 Done --Use the "Best Distance" array rather than the "hubble flow distance" array for all plots, re-run to see if the 3 faint outliers return to the trend line.
 
-Add new plot to overleaf
+Add new B-band absolute magnitude plot to overleaf
+
+Create color-color plots with m2-w1, w1-b, b-v
  
 
 ## To do for Peter
