@@ -4,6 +4,7 @@ Here's where we can track changes and make notes to what needs to be done.
 
 ## To do for Yaswant
 Done --Use the "Best Distance" array rather than the "hubble flow distance" array for all plots, re-run to see if the 3 faint outliers return to the trend line.
+
 Add new plot to overleaf
  
 
@@ -17,7 +18,9 @@ Create wavelength graphs, create boxplots for each graph, and explore the Fig. 1
 Flesh out the introduction (can re-use pieces from the dissertation intro)
 
 Re-assess results based on changes to distance usage
---new B absolute magnitude will show some scatter mostly due to distances, I think
+
+--new B absolute magnitude will show some scatter mostly due to distances, I think.
+
 The switch to colors at the time of B peak means I think we focus on colors at B peak and drop the other absolute magnitudes.
 
 
